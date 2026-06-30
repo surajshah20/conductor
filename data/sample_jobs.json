@@ -1,0 +1,37 @@
+{
+  "jobs": [
+    {
+      "name": "simple_3_step",
+      "steps": [
+        { "name": "fetch", "sleep_ms": 200, "side_effect": "log:fetched" },
+        { "name": "summarize", "sleep_ms": 500, "side_effect": "log:summarized" },
+        { "name": "save", "sleep_ms": 100, "side_effect": "log:saved" }
+      ]
+    },
+    {
+      "name": "long_5_step",
+      "steps": [
+        { "name": "step_1", "sleep_ms": 300, "side_effect": "log:1" },
+        { "name": "step_2", "sleep_ms": 800, "side_effect": "log:2" },
+        { "name": "step_3", "sleep_ms": 1500, "side_effect": "log:3" },
+        { "name": "step_4", "sleep_ms": 600, "side_effect": "log:4" },
+        { "name": "step_5", "sleep_ms": 200, "side_effect": "log:5" }
+      ]
+    },
+    {
+      "name": "ten_step_resilience",
+      "steps": [
+        { "name": "s1", "sleep_ms": 100, "side_effect": "log:s1" },
+        { "name": "s2", "sleep_ms": 100, "side_effect": "log:s2" },
+        { "name": "s3", "sleep_ms": 100, "side_effect": "log:s3" },
+        { "name": "s4", "sleep_ms": 100, "side_effect": "log:s4" },
+        { "name": "s5", "sleep_ms": 100, "side_effect": "log:s5" },
+        { "name": "s6", "sleep_ms": 100, "side_effect": "log:s6" },
+        { "name": "s7", "sleep_ms": 100, "side_effect": "log:s7" },
+        { "name": "s8", "sleep_ms": 100, "side_effect": "log:s8" },
+        { "name": "s9", "sleep_ms": 100, "side_effect": "log:s9" },
+        { "name": "s10", "sleep_ms": 100, "side_effect": "log:s10" }
+      ]
+    }
+  ]
+}
